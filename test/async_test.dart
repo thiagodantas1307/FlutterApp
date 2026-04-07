@@ -27,7 +27,6 @@ Stream<int> count() async* {
   }
 }
 
-// ✅ FUNÇÃO PEDIDA NA ATIVIDADE
 Stream<double> media(List<String> nomes) async* {
   for (String nome in nomes) {
     List<double>? notas = await search(nome);
@@ -80,7 +79,7 @@ void main() {
       );
     });
 
-    // ✅ TESTE DA MÉDIA
+    //TESTE DA MÉDIA
     test('Testando media em Stream', () {
       List<double> resultados = [];
 
