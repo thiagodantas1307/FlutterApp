@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'components.dart';
 import 'theme.dart';
+import 'students_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,17 +13,17 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-  title: 'Flutter Demo',
-  theme: ThemeData(
-    colorScheme: MaterialTheme.lightScheme(),
-    useMaterial3: true,
-  ),
-  darkTheme: ThemeData(
-    colorScheme: MaterialTheme.darkScheme(),
-    useMaterial3: true,
-  ),
-  home: const MyHomePage(title: 'Flutter Demo Home Page'),
-);
+      title: 'Flutter Demo',
+      theme: ThemeData(
+        colorScheme: MaterialTheme.lightScheme(),
+        useMaterial3: true,
+      ),
+      darkTheme: ThemeData(
+        colorScheme: MaterialTheme.darkScheme(),
+        useMaterial3: true,
+      ),
+      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+    );
   }
 }
 
@@ -83,6 +84,19 @@ class _MyHomePageState extends State<MyHomePage> {
                     context,
                     MaterialPageRoute(
                       builder: (_) => const ComponentsPage(),
+                    ),
+                  );
+                },
+              ),
+              ListTile(
+                leading: const Icon(Icons.person),
+                title: const Text('Alunos'),
+                onTap: () {
+                  Navigator.pop(context);
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const StudentsPage(),
                     ),
                   );
                 },
